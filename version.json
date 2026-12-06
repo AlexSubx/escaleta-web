@@ -1,0 +1,5 @@
+{
+  "version": "0.3.0",
+  "page": "https://github.com/AlexSubx/Escaleta/releases/tag/v0.3.0",
+  "notes": "- Avisos de versión nueva: Escaleta te avisa cuando hay una actualización (como esta).\n- Copias de seguridad: en Ajustes → Datos puedes exportar todo a un .zip y restaurarlo, o volver a una copia semanal.\n- Incluye lo de 0.2.x: conectar Drive con el navegador en móviles sin Google Play, PDF con párrafos largos y el cursor que ya no salta."
+}
