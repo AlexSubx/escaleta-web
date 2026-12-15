@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
-  "page": "https://github.com/AlexSubx/Escaleta/releases/tag/v0.4.0",
-  "notes": "- Nueva sección Canales: qué serie sale ahora en cada canal, cuántos episodios lleva, cuándo terminará y cuál entra después (varias a la vez si quieres).\n- Los vídeos pueden tener canal y la lista se puede filtrar por canal."
+  "version": "0.4.1",
+  "page": "https://github.com/AlexSubx/Escaleta/releases/tag/v0.4.1",
+  "notes": "- Canales: cada serie puede subir sola sus episodios cada día («Episodios al día» al editarla). Al llegar al total entra la siguiente de la cola con el mismo ritmo."
 }
